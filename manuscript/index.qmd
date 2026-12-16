@@ -18,16 +18,6 @@ authors:
         postal-code: 3012
         # url: https://www.dh.unibe.ch/about_us/team/index_eng.html
         role: Associate Researcher
-      - id: ethz
-        name: ETH Zurich
-        department: ETH Library
-        group: Research Analytics Services
-        address: Rämistrasse 101
-        city: Zurich
-        region: Zurich
-        country: Switzerland
-        postal-code: 8092
-        # url: https://ethz.ch/staffnet/de/organisation/abteilungen/eth-bibliothek/mitarbeitende-der-eth-bibliothek/profil.moritz-maehr.html
   - name: Noëlle Schnegg
     orcid: 0009-0008-5207-6652
     email: noelleschnegg@gmail.com
